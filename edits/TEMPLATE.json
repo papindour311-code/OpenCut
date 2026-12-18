@@ -1,0 +1,144 @@
+{
+  "episode": "S01E00",
+  "output": "../renders/S01E00.mp4",
+  "folders": {
+    "video": "../media/video",
+    "voice": "../media/voice",
+    "music": "../media/music",
+    "sfx": "../media/sfx"
+  },
+  "ducking": {
+    "enabled": true,
+    "threshold": 0.02,
+    "ratio": 8,
+    "attack_ms": 20,
+    "release_ms": 400
+  },
+  "shots": [
+    {
+      "id": "S01E00_SH01",
+      "file": "S01E00_SH01.mp4",
+      "duration": 5.0,
+      "beat": "Hook"
+    },
+    {
+      "id": "S01E00_SH02",
+      "file": "S01E00_SH02.mp4",
+      "duration": 7.0,
+      "beat": "Discovery"
+    },
+    {
+      "id": "S01E00_SH03",
+      "file": "S01E00_SH03.mp4",
+      "duration": 8.0,
+      "beat": "Discovery"
+    },
+    {
+      "id": "S01E00_SH04",
+      "file": "S01E00_SH04.mp4",
+      "duration": 6.0,
+      "beat": "Action"
+    },
+    {
+      "id": "S01E00_SH05",
+      "file": "S01E00_SH05.mp4",
+      "duration": 6.0,
+      "beat": "Action"
+    },
+    {
+      "id": "S01E00_SH06",
+      "file": "S01E00_SH06.mp4",
+      "duration": 6.0,
+      "beat": "Action"
+    },
+    {
+      "id": "S01E00_SH07",
+      "file": "S01E00_SH07.mp4",
+      "duration": 7.0,
+      "beat": "Action"
+    },
+    {
+      "id": "S01E00_SH08",
+      "file": "S01E00_SH08.mp4",
+      "duration": 5.0,
+      "beat": "Twist"
+    },
+    {
+      "id": "S01E00_SH09",
+      "file": "S01E00_SH09.mp4",
+      "duration": 5.0,
+      "beat": "Twist"
+    },
+    {
+      "id": "S01E00_SH10",
+      "file": "S01E00_SH10.mp4",
+      "duration": 5.0,
+      "beat": "Cliffhanger"
+    }
+  ],
+  "audio": [
+    {
+      "type": "sfx",
+      "id": "AMB_EMBERFALL_01",
+      "file": "AMB_EMBERFALL_01.wav",
+      "start": 0.0,
+      "end": 20.0,
+      "gain_db": -14,
+      "fade_out": 1.5
+    },
+    {
+      "type": "music",
+      "id": "S01E00_M01",
+      "file": "S01E00_M01.wav",
+      "start": 0.0,
+      "end": 20.0,
+      "gain_db": -6,
+      "fade_in": 0.3,
+      "fade_out": 1.5
+    },
+    {
+      "type": "voice",
+      "id": "S01E00_L01_KAEL",
+      "file": "S01E00_L01_KAEL.wav",
+      "start": 1.0
+    },
+    {
+      "type": "sfx",
+      "id": "MAG_AETHER_SENSE_01",
+      "file": "MAG_AETHER_SENSE_01.wav",
+      "start": 12.5,
+      "gain_db": -3
+    },
+    {
+      "type": "music",
+      "id": "S01E00_M02",
+      "file": "S01E00_M02.wav",
+      "start": 20.0,
+      "end": 55.0,
+      "gain_db": -6,
+      "fade_in": 0.5,
+      "fade_out": 1.0
+    },
+    {
+      "type": "sfx",
+      "id": "UI_RISER_01",
+      "file": "UI_RISER_01.wav",
+      "start": 52.0,
+      "gain_db": -6
+    },
+    {
+      "type": "music",
+      "id": "S01E00_M03",
+      "file": "cliffhanger_sting.wav",
+      "start": 55.5,
+      "gain_db": 0
+    },
+    {
+      "type": "sfx",
+      "id": "UI_HIT_01",
+      "file": "UI_HIT_01.wav",
+      "start": 55.5,
+      "gain_db": -4
+    }
+  ]
+}
