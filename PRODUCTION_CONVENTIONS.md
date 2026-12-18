@@ -38,7 +38,7 @@ openverse-api                   ──► fill gaps with openly licensed media +
 
 Episode numbering is absolute within a season: Season 2 starts at `S02E01` (= episode 41 of the series).
 
-Character codes: `KAEL`, `NYX`, `LYRA`, `ELIA`, `DARIUS`, `MORDRAK`, `IGNOR`, `CRYOS`, `VESPERA`, `SKARN`, `TORVIN`, `ALDRIC`, `NARRATOR`.
+Character codes: `KAEL`, `NYX`, `LYRA`, `ELIA`, `DARIUS`, `MORDRAK`, `IGNOR`, `CRYOS`, `VESPERA`, `SKARN`, `TORVIN`, `ALDRIC`, `MAREN`, `ANCIENT_DRAGON`, `VILLAGER1`, `VILLAGER2`, `VILLAGER3`, `NARRATOR`.
 
 ## Technical specs
 

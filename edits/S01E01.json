@@ -1,0 +1,314 @@
+{
+  "episode": "S01E01",
+  "title": "The Awakening Ceremony",
+  "output": "../renders/S01E01.mp4",
+  "folders": {
+    "video": "../media/video",
+    "voice": "../media/voice",
+    "music": "../media/music",
+    "sfx": "../media/sfx"
+  },
+  "ducking": {
+    "enabled": true,
+    "threshold": 0.02,
+    "ratio": 8,
+    "attack_ms": 20,
+    "release_ms": 400
+  },
+  "shots": [
+    {
+      "id": "S01E01_SH01",
+      "file": "S01E01_SH01.mp4",
+      "duration": 4,
+      "beat": "Hook"
+    },
+    {
+      "id": "S01E01_SH02",
+      "file": "S01E01_SH02.mp4",
+      "duration": 4,
+      "beat": "Hook"
+    },
+    {
+      "id": "S01E01_SH03",
+      "file": "S01E01_SH03.mp4",
+      "duration": 8,
+      "beat": "Discovery"
+    },
+    {
+      "id": "S01E01_SH04",
+      "file": "S01E01_SH04.mp4",
+      "duration": 4,
+      "beat": "Discovery"
+    },
+    {
+      "id": "S01E01_SH05",
+      "file": "S01E01_SH05.mp4",
+      "duration": 4,
+      "beat": "Action"
+    },
+    {
+      "id": "S01E01_SH06",
+      "file": "S01E01_SH06.mp4",
+      "duration": 5,
+      "beat": "Action"
+    },
+    {
+      "id": "S01E01_SH07",
+      "file": "S01E01_SH07.mp4",
+      "duration": 4,
+      "beat": "Action"
+    },
+    {
+      "id": "S01E01_SH08",
+      "file": "S01E01_SH08.mp4",
+      "duration": 4,
+      "beat": "Action"
+    },
+    {
+      "id": "S01E01_SH09",
+      "file": "S01E01_SH09.mp4",
+      "duration": 4,
+      "beat": "Action"
+    },
+    {
+      "id": "S01E01_SH10",
+      "file": "S01E01_SH10.mp4",
+      "duration": 8,
+      "beat": "Twist"
+    },
+    {
+      "id": "S01E01_SH11",
+      "file": "S01E01_SH11.mp4",
+      "duration": 7,
+      "beat": "Twist"
+    },
+    {
+      "id": "S01E01_SH12",
+      "file": "S01E01_SH12.mp4",
+      "duration": 4,
+      "beat": "Cliffhanger"
+    }
+  ],
+  "audio": [
+    {
+      "type": "sfx",
+      "id": "AMB_EMBERFALL_01",
+      "file": "AMB_EMBERFALL_01.wav",
+      "start": 0.0,
+      "gain_db": -14,
+      "end": 41.0,
+      "fade_out": 0.5
+    },
+    {
+      "type": "sfx",
+      "id": "FOL_CROWD_MURMUR_01",
+      "file": "FOL_CROWD_MURMUR_01.wav",
+      "start": 0.0,
+      "gain_db": -16,
+      "end": 17.0,
+      "fade_out": 0.8
+    },
+    {
+      "type": "sfx",
+      "id": "AMB_DRAGON_NEST_01",
+      "file": "AMB_DRAGON_NEST_01.wav",
+      "start": 41.0,
+      "gain_db": -12,
+      "end": 49.0,
+      "fade_in": 0.3,
+      "fade_out": 0.5
+    },
+    {
+      "type": "sfx",
+      "id": "AMB_DRAGON_NEST_01",
+      "file": "AMB_DRAGON_NEST_01.wav",
+      "start": 56.0,
+      "gain_db": -14,
+      "end": 60.0,
+      "fade_in": 0.2
+    },
+    {
+      "type": "music",
+      "id": "S01E01_M01",
+      "file": "S01E01_M01.wav",
+      "start": 0.0,
+      "end": 24.0,
+      "gain_db": -6,
+      "fade_out": 2.0
+    },
+    {
+      "type": "music",
+      "id": "S01E01_M02",
+      "file": "S01E01_M02.wav",
+      "start": 20.0,
+      "end": 29.5,
+      "gain_db": -6,
+      "fade_in": 1.0,
+      "fade_out": 0.05
+    },
+    {
+      "type": "music",
+      "id": "S01E01_M03",
+      "file": "S01E01_M03.wav",
+      "start": 37.0,
+      "end": 56.0,
+      "gain_db": -8,
+      "fade_in": 0.5,
+      "fade_out": 0.5
+    },
+    {
+      "type": "music",
+      "id": "S01E01_M04",
+      "file": "cliffhanger_sting.wav",
+      "start": 56.0,
+      "end": 60.0,
+      "gain_db": 0
+    },
+    {
+      "type": "voice",
+      "id": "S01E01_L01_NARRATOR",
+      "file": "S01E01_L01_NARRATOR.wav",
+      "start": 0.5
+    },
+    {
+      "type": "voice",
+      "id": "S01E01_L02_TORVIN",
+      "file": "S01E01_L02_TORVIN.wav",
+      "start": 9.0
+    },
+    {
+      "type": "voice",
+      "id": "S01E01_L03_KAEL",
+      "file": "S01E01_L03_KAEL.wav",
+      "start": 12.5
+    },
+    {
+      "type": "voice",
+      "id": "S01E01_L04_MAREN",
+      "file": "S01E01_L04_MAREN.wav",
+      "start": 16.8
+    },
+    {
+      "type": "voice",
+      "id": "S01E01_L05_MAREN",
+      "file": "S01E01_L05_MAREN.wav",
+      "start": 30.0
+    },
+    {
+      "type": "voice",
+      "id": "S01E01_L06_VILLAGER1",
+      "file": "S01E01_L06_VILLAGER1.wav",
+      "start": 33.3
+    },
+    {
+      "type": "voice",
+      "id": "S01E01_L07_VILLAGER2",
+      "file": "S01E01_L07_VILLAGER2.wav",
+      "start": 34.6
+    },
+    {
+      "type": "voice",
+      "id": "S01E01_L08_VILLAGER3",
+      "file": "S01E01_L08_VILLAGER3.wav",
+      "start": 35.6
+    },
+    {
+      "type": "voice",
+      "id": "S01E01_L09_ANCIENT_DRAGON",
+      "file": "S01E01_L09_ANCIENT_DRAGON.wav",
+      "start": 46.0
+    },
+    {
+      "type": "voice",
+      "id": "S01E01_L10_NARRATOR",
+      "file": "S01E01_L10_NARRATOR.wav",
+      "start": 50.0
+    },
+    {
+      "type": "voice",
+      "id": "S01E01_L11_ANCIENT_DRAGON",
+      "file": "S01E01_L11_ANCIENT_DRAGON.wav",
+      "start": 56.3
+    },
+    {
+      "type": "sfx",
+      "id": "FOL_CROWD_HUSH_01",
+      "file": "FOL_CROWD_HUSH_01.wav",
+      "start": 16.0,
+      "gain_db": -10
+    },
+    {
+      "type": "sfx",
+      "id": "FOL_STEPS_STONE_01",
+      "file": "FOL_STEPS_STONE_01.wav",
+      "start": 20.0,
+      "gain_db": -8,
+      "end": 24.0
+    },
+    {
+      "type": "sfx",
+      "id": "MAG_CRYSTAL_COLORS_01",
+      "file": "MAG_CRYSTAL_COLORS_01.wav",
+      "start": 24.0,
+      "gain_db": -4,
+      "end": 29.5,
+      "fade_out": 0.1
+    },
+    {
+      "type": "sfx",
+      "id": "MAG_AWAKENING_FAIL_01",
+      "file": "MAG_AWAKENING_FAIL_01.wav",
+      "start": 29.3,
+      "gain_db": -3
+    },
+    {
+      "type": "sfx",
+      "id": "MAG_TORCHES_OUT_01",
+      "file": "MAG_TORCHES_OUT_01.wav",
+      "start": 29.6,
+      "gain_db": -4
+    },
+    {
+      "type": "sfx",
+      "id": "FOL_CROWD_GASP_01",
+      "file": "FOL_CROWD_GASP_01.wav",
+      "start": 32.8,
+      "gain_db": -8
+    },
+    {
+      "type": "sfx",
+      "id": "MAG_AETHER_PULSE_01",
+      "file": "MAG_AETHER_PULSE_01.wav",
+      "start": 39.0,
+      "gain_db": -6
+    },
+    {
+      "type": "sfx",
+      "id": "DRG_EYE_OPEN_01",
+      "file": "DRG_EYE_OPEN_01.wav",
+      "start": 45.0,
+      "gain_db": -4
+    },
+    {
+      "type": "sfx",
+      "id": "MAG_AETHER_SENSE_01",
+      "file": "MAG_AETHER_SENSE_01.wav",
+      "start": 49.2,
+      "gain_db": -4
+    },
+    {
+      "type": "sfx",
+      "id": "DRG_DEEP_BREATH_01",
+      "file": "DRG_DEEP_BREATH_01.wav",
+      "start": 57.0,
+      "gain_db": -8
+    },
+    {
+      "type": "sfx",
+      "id": "UI_HIT_01",
+      "file": "UI_HIT_01.wav",
+      "start": 59.4,
+      "gain_db": -4
+    }
+  ]
+}
